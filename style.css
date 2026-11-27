@@ -1,0 +1,52 @@
+#fundo {
+  height: 450px;
+  width: 360px;
+  background-color: black;
+  display: flex;
+  padding: 5px;
+  flex-direction: column;
+}
+
+.linha {
+  display: flex;
+}
+
+.dest {
+  height: 80px;
+  width: 80px;
+  background-color: gray;
+  margin: 5px;
+  color: white;
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+#viantigo {
+  height: 30px;
+  width: 350px;
+  background-color: purple;
+  margin: 5px;
+  color: black;
+  font-size: 28px;
+  margin-bottom: 0;
+}
+
+#viatual {
+  height: 50px;
+  width: 350px;
+  background-color: #DDA0DD;
+  margin: 5px;
+  margin-top: 0;
+  color: black;
+  font-family: Arial, sans-serif;
+  font-size: 30px;
+  overflow: hidden;
+}
+
+.dest:hover {
+  background-color: purple;
+}
